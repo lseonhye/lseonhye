@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=f6e4f2&height=100&section=header&text=Seonhye%20Lee&fontSize=38&fontColor=555555&animation=fadeIn&fontAlign=50)
+![header](https://capsule-render.vercel.app/api?type=waving&color=f6e4f2&height=120&section=header&text=Seonhye%20Lee&fontSize=38&fontColor=555555&animation=fadeIn&fontAlign=50)
 
 <p align="center">
   <span style="font-size:16px; color:#555555">Backend Developer</span>
