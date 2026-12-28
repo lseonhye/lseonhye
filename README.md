@@ -9,6 +9,7 @@
 
 ---
 
+
 <h3 align="center">
   <span style="color:#333333">Tech Stack</span>
 </h3>
@@ -20,22 +21,19 @@
   <img src="https://img.shields.io/badge/SpringSecurity-F9A8C4?style=flat&logo=springsecurity&logoColor=white"/>
   <img src="https://img.shields.io/badge/SpringDataJPA-F9A8C4?style=flat&logo=spring&logoColor=white"/>
   <img src="https://img.shields.io/badge/JdbcTemplate-F9A8C4?style=flat"/>
-  
-  <br/><br/>
-
+</p>
+<p align="center">
   <b>Database</b><br/>
   <img src="https://img.shields.io/badge/PostgreSQL-bcbcf2?style=flat&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-bcbcf2?style=flat"/>
-
-  <br/><br/>
-
+</p>
+<p align="center">
   <b>API & AI</b><br/>
   <img src="https://img.shields.io/badge/REST_API-f7c1d9?style=flat"/>
   <img src="https://img.shields.io/badge/SSE-f7c1d9?style=flat"/>
   <img src="https://img.shields.io/badge/OpenAI_API-f7c1d9?style=flat&logo=openai&logoColor=white"/>
-
-  <br/><br/>
-
+</p>
+<p align="center">
   <b>Infrastructure & Tools</b><br/>
   <img src="https://img.shields.io/badge/Docker-bcbcf2?style=flat&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Linux-bcbcf2?style=flat&logo=linux&logoColor=white"/>
@@ -44,6 +42,7 @@
   <img src="https://img.shields.io/badge/GitHub-f7c1d9?style=flat&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-f7c1d9?style=flat&logo=postman&logoColor=white"/>
 </p>
+
 
 ---
 
